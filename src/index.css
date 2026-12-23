@@ -18,8 +18,9 @@ code {
 
 /* Basic container to center content */
 .container {
+  box-sizing: border-box;
+  width: 100%;
   max-width: 960px;
-  margin: auto;
-  overflow: hidden;
+  margin: 0 auto;
   padding: 0 20px;
 }

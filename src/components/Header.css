@@ -1,0 +1,27 @@
+.app-header {
+  background: #1f2937;
+  color: #fff;
+  padding: 16px 0;
+}
+
+.app-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.app-header nav {
+  display: flex;
+  gap: 20px;
+}
+
+.app-header a {
+  color: #fff;
+}
